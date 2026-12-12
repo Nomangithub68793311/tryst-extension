@@ -1,0 +1,31 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <h1>Session Restorer</h1>
+    <p class="hint">
+      Log in on the site, click <strong>Capture session</strong>, then
+      <strong>Inject &amp; Login</strong> to restore it later.
+    </p>
+    <textarea
+      id="data"
+      spellcheck="false"
+      placeholder='{"cookies": [...], "origins": [...]}'
+    ></textarea>
+    <div class="row">
+      <button id="capture" type="button" class="primary">Capture session</button>
+    </div>
+    <div class="row">
+      <button id="loadBundled" type="button">Load bundled</button>
+      <button id="loadCaptured" type="button">Load captured</button>
+      <button id="clear" type="button">Clear</button>
+    </div>
+    <button id="restore" type="button" class="primary">Inject &amp; Login</button>
+    <pre id="status"></pre>
+    <script src="lib/normalize.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>

@@ -1,0 +1,89 @@
+i want to develop a google chrome extension for push local storage data in a website after pushing those session it will login automatecally {
+  "cookies": [
+    {
+      "name": "__eventn_id",
+      "path": "/",
+      "value": "ec8fc12c-935b-44d5-94fc-5b1f5b16b5d8",
+      "domain": ".tryst.link",
+      "secure": true,
+      "expires": 1828937333.515022,
+      "httpOnly": false,
+      "sameSite": "None"
+    },
+    {
+      "name": "prev_login",
+      "path": "/",
+      "value": "GBTOfrB2KoXeBpYAFgLixqDV2os%2F9W%2BQZGxLzrulzNshbhiEXhgqs%2FXI6bepbZwQtrNZ%2Bu12wdUdvgEPMHe3VsDe4PC535OVHKs4ZqtfDnYFS8QjlQY09A53mx8MUb9XHZUHSAc7eIaUqpEl--mIksDJaIjUQ%2FeAlN--ii3Y3hypNP3Yr2HCsaLXyw%3D%3D",
+      "domain": "app.tryst.link",
+      "secure": false,
+      "expires": 1828937339.118331,
+      "httpOnly": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "__eventn_uid",
+      "path": "/",
+      "value": "c727ef53-d8e6-4a5f-8057-b090572d4879",
+      "domain": ".tryst.link",
+      "secure": true,
+      "expires": 1828937340.335826,
+      "httpOnly": false,
+      "sameSite": "None"
+    },
+    {
+      "name": "__eventn_id_usr",
+      "path": "/",
+      "value": "%7B%22id%22%3A%22c727ef53-d8e6-4a5f-8057-b090572d4879%22%2C%22user_type%22%3A%22provider%22%7D",
+      "domain": ".tryst.link",
+      "secure": true,
+      "expires": 1828937340.335935,
+      "httpOnly": false,
+      "sameSite": "None"
+    },
+    {
+      "name": "_tryst_session",
+      "path": "/",
+      "value": "I9VKS6ZylJGBMrvE%2BA8P6XnSgaYyZcLuleuwZRn1aWwWbaN78cg9ev%2FXoF9TBMlgBDJQ8%2FMhfLHRVuTNBypw9Cg0RYWlBHMrgGkJUU67A4K1kSbOe6tBSEqkRvaYOpoUbEge%2B5Iv0KnE38tbkS1YGMqBJmNMc5mYVNSAyh8bytSVFS%2BJOfxE1BjitST%2FYo9X3C5Xnm9DsQNXHmuUzQ5sItP7QRcen53xckzaIZDLoNa1STNl9DK2abjjJD5bWw9t00EvHL7htoUHmpg4qqqyizRjfc8kixjDpLQNyMYRgsPmiS%2BwXJsGvfAmZBBZLdbeB6rxoKxg%2BUmUV9%2FfoAq7nD2C%2BfHWd6BDmpliWWevRMitJJmJw6MwA6Gn8Jt1pgsW5Mt0cicWdgVUGWc06ZP5MwLD8sawZUiqgQJ5lOe2yl%2FVxFbejQMDq9Al8E5hCX3qhWFUODo6bGZB2gc9PKVmxDYuJCpfwaxSIKDRHS%2BEcypSlp5TJhwCy69lQJbLhsmkG9AzBGIykJ%2BhFIAIacTLoFad1NZb0k8NVk1Qwt59AzjXk9mpGBve%2FqkRY14ws0uoCaH%2F3c11VhCTZpFfc20mkv0ZlwBgqGYFFduA6haUYaVjSSCiDNyO2D11YMg94yWUCB5EJzV349AYa7m5a0PFjSKswMfiq1gtLIPl2gDL9JR6MZAw1acde2anAObFcBVAfCDEyRarUs%2BXNbqSskyWMOonNHvI7ZN2LfGo3OnfMWmYPw8I0O6h94ZNd1UbA1eaajqaDy%2BXCkk7dMSE6kDFo%2BZt7UV9dU1f850uYl8gxYhwc0ZfJn%2FZV9RSDAiIfpx0Hxad%2BZ65%2FU2V%2B%2FoZ6PbznnrkLERhR%2BlCoUgdWD32Ur5Dew4f5ytI1hBx4V1pIaFIzpc%2Fq7WjXNFuBzRUeNL5C073etuKvzqX3tD6s8%2FfbcQWVdU79IyIven6P7s4Efen0DKvOr9B8gIMe628fbe4Pu9WYj6734rBCiF8RGg6HlxnOsyhCv6G2xeOAz0eZsnOxFteWOUw2aS2jF3P4ECloDusu%2BqMOrqCgKIGyORfFwgHKjeBcah79GdZAB%2FFDQUL6HnnFYMpAEY%3D--JAa%2Bm1hmeq%2B%2Bv0v1--Y9YWs5FJ%2FF0m0iT8rVrGDA%3D%3D",
+      "domain": ".tryst.link",
+      "secure": true,
+      "expires": 1795586975.956786,
+      "httpOnly": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "ph_u",
+      "path": "/",
+      "value": "%7B%22distinct_id%22%3A%22c727ef53-d8e6-4a5f-8057-b090572d4879%22%2C%22%24sesid%22%3A%5B1794377376043%2C%2201a1c939-4006-7da2-a230-5f6897c44552%22%2C1794377334790%5D%2C%22%24epp%22%3Atrue%7D",
+      "domain": ".tryst.link",
+      "secure": true,
+      "expires": 1825913376,
+      "httpOnly": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://tryst.link",
+      "localStorage": [
+        {
+          "name": "ph_u",
+          "value": "{\"distinct_id\":\"c727ef53-d8e6-4a5f-8057-b090572d4879\",\"$sesid\":[1794377376043,\"01a1c939-4006-7da2-a230-5f6897c44552\",1794377334790],\"$epp\":true,\"$client_session_props\":{\"sessionId\":\"01a1c939-4006-7da2-a230-5f6897c44552\",\"props\":{\"initialPathName\":\"/log_in\",\"referringDomain\":\"$direct\",\"utm_source\":null,\"utm_medium\":null,\"utm_campaign\":null,\"utm_content\":null,\"utm_term\":null,\"gclid\":null,\"gad_source\":null,\"gclsrc\":null,\"dclid\":null,\"gbraid\":null,\"wbraid\":null,\"fbclid\":null,\"msclkid\":null,\"twclid\":null,\"li_fat_id\":null,\"mc_cid\":null,\"igshid\":null,\"ttclid\":null,\"rdt_cid\":null}},\"$device_id\":\"01a1c939-4007-7c75-aec2-8969eb22f82a\",\"$user_state\":\"identified\",\"$active_feature_flags\":[\"contact-challenge\"],\"$enabled_feature_flags\":{\"session-replay\":false,\"null-experiment\":false,\"contact-challenge\":\"altcha\"},\"$feature_flag_payloads\":{},\"$session_recording_enabled_server_side\":true,\"$console_log_recording_enabled_server_side\":true,\"$session_recording_network_payload_capture\":{\"capturePerformance\":{\"network_timing\":true,\"web_vitals\":true,\"web_vitals_allowed_metrics\":null}},\"$session_recording_canvas_recording\":{},\"$replay_sample_rate\":0.05,\"$replay_minimum_duration\":15000,\"$session_is_sampled\":false,\"$autocapture_disabled_server_side\":false,\"$heatmaps_enabled_server_side\":true,\"$web_vitals_enabled_server_side\":true,\"$web_vitals_allowed_metrics\":null,\"$exception_capture_endpoint_suffix\":\"/e/\",\"$exception_capture_enabled_server_side\":false,\"$dead_clicks_enabled_server_side\":false,\"$user_id\":\"c727ef53-d8e6-4a5f-8057-b090572d4879\",\"$stored_person_properties\":{\"id\":\"c727ef53-d8e6-4a5f-8057-b090572d4879\",\"user_type\":\"provider\"}}"
+        },
+        {
+          "name": "pa_identified_id",
+          "value": "c727ef53-d8e6-4a5f-8057-b090572d4879"
+        }
+      ]
+    }
+  ],
+  "documentCookie": "__eventn_id=ec8fc12c-935b-44d5-94fc-5b1f5b16b5d8; prev_login=GBTOfrB2KoXeBpYAFgLixqDV2os%2F9W%2BQZGxLzrulzNshbhiEXhgqs%2FXI6bepbZwQtrNZ%2Bu12wdUdvgEPMHe3VsDe4PC535OVHKs4ZqtfDnYFS8QjlQY09A53mx8MUb9XHZUHSAc7eIaUqpEl--mIksDJaIjUQ%2FeAlN--ii3Y3hypNP3Yr2HCsaLXyw%3D%3D; __eventn_uid=c727ef53-d8e6-4a5f-8057-b090572d4879; __eventn_id_usr=%7B%22id%22%3A%22c727ef53-d8e6-4a5f-8057-b090572d4879%22%2C%22user_type%22%3A%22provider%22%7D; ph_u=%7B%22distinct_id%22%3A%22c727ef53-d8e6-4a5f-8057-b090572d4879%22%2C%22%24sesid%22%3A%5B1794377376043%2C%2201a1c939-4006-7da2-a230-5f6897c44552%22%2C1794377334790%5D%2C%22%24epp%22%3Atrue%7D",
+  "clientLocalStorage": {
+    "ph_u": "{\"distinct_id\":\"c727ef53-d8e6-4a5f-8057-b090572d4879\",\"$sesid\":[1794377376043,\"01a1c939-4006-7da2-a230-5f6897c44552\",1794377334790],\"$epp\":true,\"$client_session_props\":{\"sessionId\":\"01a1c939-4006-7da2-a230-5f6897c44552\",\"props\":{\"initialPathName\":\"/log_in\",\"referringDomain\":\"$direct\",\"utm_source\":null,\"utm_medium\":null,\"utm_campaign\":null,\"utm_content\":null,\"utm_term\":null,\"gclid\":null,\"gad_source\":null,\"gclsrc\":null,\"dclid\":null,\"gbraid\":null,\"wbraid\":null,\"fbclid\":null,\"msclkid\":null,\"twclid\":null,\"li_fat_id\":null,\"mc_cid\":null,\"igshid\":null,\"ttclid\":null,\"rdt_cid\":null}},\"$device_id\":\"01a1c939-4007-7c75-aec2-8969eb22f82a\",\"$user_state\":\"identified\",\"$active_feature_flags\":[\"contact-challenge\"],\"$enabled_feature_flags\":{\"session-replay\":false,\"null-experiment\":false,\"contact-challenge\":\"altcha\"},\"$feature_flag_payloads\":{},\"$session_recording_enabled_server_side\":true,\"$console_log_recording_enabled_server_side\":true,\"$session_recording_network_payload_capture\":{\"capturePerformance\":{\"network_timing\":true,\"web_vitals\":true,\"web_vitals_allowed_metrics\":null}},\"$session_recording_canvas_recording\":{},\"$replay_sample_rate\":0.05,\"$replay_minimum_duration\":15000,\"$session_is_sampled\":false,\"$autocapture_disabled_server_side\":false,\"$heatmaps_enabled_server_side\":true,\"$web_vitals_enabled_server_side\":true,\"$web_vitals_allowed_metrics\":null,\"$exception_capture_endpoint_suffix\":\"/e/\",\"$exception_capture_enabled_server_side\":false,\"$dead_clicks_enabled_server_side\":false,\"$user_id\":\"c727ef53-d8e6-4a5f-8057-b090572d4879\",\"$stored_person_properties\":{\"id\":\"c727ef53-d8e6-4a5f-8057-b090572d4879\",\"user_type\":\"provider\"}}",
+    "pa_identified_id": "c727ef53-d8e6-4a5f-8057-b090572d4879"
+  },
+  "clientSessionStorage": {
+    "ph_u": "{}",
+    "ph_u_window_id": "\"01a1c939-4006-7da2-a230-5f69595360c2\"",
+    "ph_u_primary_window_exists": "true"
+  }
+}
